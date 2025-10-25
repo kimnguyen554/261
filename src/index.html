@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cà phê 261</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <h1 class="logo">☕ Cà phê 261</h1>
+        <ul class="nav-links">
+          <li><a href="#">Trang chủ</a></li>
+          <li><a href="#">Sản phẩm</a></li>
+          <li><a href="#">Giới thiệu</a></li>
+          <li><a href="#">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero">
+        <h2>
+          Cà phê không chỉ để uống —<br />
+          mà để cảm nhận
+        </h2>
+        <p>Đậm đà hương vị Việt</p>
+        <a href="#product-list" class="btn">Khám phá ngay</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="product-section">
+        <h2>Sản phẩm nổi bật</h2>
+
+        <div class="filter-buttons">
+          <button onclick="filterProducts('all')">Tất cả</button>
+          <button onclick="filterProducts('arabica')">Arabica</button>
+          <button onclick="filterProducts('robusta')">Robusta</button>
+          <button onclick="filterProducts('blend')">Blend</button>
+        </div>
+
+        <div id="product-list" class="product-grid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 Cà phê 261 — Đậm đà hương vị Việt Nam</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
