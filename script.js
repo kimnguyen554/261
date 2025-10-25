@@ -34,20 +34,21 @@ function filterProducts(type) {
   else renderProducts(allProducts.filter((p) => p.type === type));
 }
 
-function subscribeEmail(event) {
-  event.preventDefault();
+// ---- Email Subscribe ----
+document.getElementById("subscribeForm").addEventListener("submit", (e) => {
+  e.preventDefault();
   const email = document.getElementById("emailInput").value.trim();
-  const msg = document.getElementById("emailMessage");
+  const message = document.getElementById("subscribeMessage");
 
-  if (!email) {
-    msg.textContent = "Vui lòng nhập email hợp lệ!";
-    msg.style.color = "red";
+  if (!email.includes("@") || !email.includes(".")) {
+    message.textContent = "❌ Vui lòng nhập địa chỉ email hợp lệ!";
+    message.style.color = "red";
     return;
   }
 
-  msg.textContent = "🎉 Cảm ơn bạn đã đăng ký nhận tin!";
-  msg.style.color = "green";
-  document.getElementById("emailForm").reset();
-}
+  message.textContent = `✅ Cảm ơn bạn đã đăng ký nhận tin tại ${email}!`;
+  message.style.color = "green";
+  document.getElementById("subscribeForm").reset();
+});
 
 loadProducts();

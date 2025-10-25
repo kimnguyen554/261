@@ -42,20 +42,20 @@
         <div id="product-list" class="product-grid"></div>
       </section>
 
-      <!-- Phần đăng ký email -->
-      <section class="newsletter">
-        <h3>Đăng ký nhận tin khuyến mãi</h3>
-        <p>Nhận ngay thông tin ưu đãi và sản phẩm mới nhất từ Cà phê 261</p>
-        <form id="emailForm" onsubmit="subscribeEmail(event)">
+      <!-- Email Subscription Section -->
+      <section class="subscribe-section">
+        <h2>Đăng ký nhận tin khuyến mãi</h2>
+        <p>Nhập email của bạn để nhận ưu đãi mới nhất từ Cà phê 261!</p>
+        <form id="subscribeForm" class="subscribe-form">
           <input
             type="email"
             id="emailInput"
             placeholder="Nhập email của bạn..."
             required
           />
-          <button type="submit" class="btn">Đăng ký</button>
+          <button type="submit">Đăng ký</button>
         </form>
-        <p id="emailMessage" class="email-message"></p>
+        <p id="subscribeMessage" class="subscribe-message"></p>
       </section>
     </main>
 

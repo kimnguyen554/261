@@ -1,28 +1,30 @@
+// src/Layout.js
 import React from "react";
-import { Link } from "react-router-dom";
+import "./assets/css/main.css";
 
 const Layout = ({ children }) => {
   return (
     <>
-      <header
-        style={{ background: "#3b1e1e", padding: "15px", textAlign: "center" }}
-      >
-        <Link
-          to="/"
-          style={{ color: "#fff", fontSize: "22px", textDecoration: "none" }}
-        >
-          ☕ Cà phê 261
-        </Link>
+      <header className="header">
+        <div className="inner">
+          <div className="logo">☕ Cà phê 261</div>
+          <nav>
+            <ul className="nav-links">
+              <li><a href="/">Trang chủ</a></li>
+              <li><a href="/products">Sản phẩm</a></li>
+              <li><a href="/trang1">Giới thiệu</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div className="hero">
+          <h1>Đậm đà hương vị Việt</h1>
+          <p>Hạt chọn – Rang thủ công – Tách thưởng thức</p>
+        </div>
       </header>
+
       <main>{children}</main>
-      <footer
-        style={{
-          background: "#3b1e1e",
-          color: "#f5e6d3",
-          padding: "10px",
-          textAlign: "center",
-        }}
-      >
+
+      <footer className="footer">
         © 2025 Cà phê 261 — Đậm đà hương vị Việt
       </footer>
     </>
