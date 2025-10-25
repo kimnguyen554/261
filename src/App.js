@@ -6,7 +6,7 @@ import ListProducts from "./ListProducts";
 import Chitietsanpham from "./Chitietsanpham";
 import "./assets/css/main.css";
 
-const App: React.FC = () => {
+const App = () => {
   return (
     <Router>
       <Layout>
